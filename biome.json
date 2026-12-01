@@ -1,0 +1,7 @@
+{
+  "linter": {
+    "rules": {
+      "nursery": { "noFloatingPromises": "error" }
+    }
+  }
+}
